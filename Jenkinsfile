@@ -4,7 +4,7 @@ pipeline {
     tools {
         // Configure this exact name under Manage Jenkins > Tools.
         jdk 'java-jdk'
-        maven 'Maven3'
+        maven 'maven3'
     }
 
     stages {
