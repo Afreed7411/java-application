@@ -16,14 +16,14 @@ pipeline {
 
         stage('Compile') {
             steps {
-                sh 'mvn -B clean compile'
+                bat 'mvn -B clean compile'
             }
         }
 
         stage('JUnit Tests') {
             steps {
                 // If a test fails, this command fails the stage/build.
-                sh 'mvn -B test'
+                bat 'mvn -B test'
             }
         }
     }
