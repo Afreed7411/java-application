@@ -18,7 +18,7 @@ class CalculatorTest {
     @Test
     @DisplayName("Addition returns the sum")
     void additionReturnsSum() {
-        assertEquals(40, calculator.add(10, 20));
+        assertEquals(30, calculator.add(10, 20));
     }
 
     @Test
